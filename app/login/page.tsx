@@ -1,0 +1,3 @@
+import Link from "next/link";
+import { signIn } from "@/auth";
+export default function LoginPage(){return <main className="auth-page"><Link className="brand" href="/">PULSE F<span>●</span>TNESS</Link><form className="auth-card" action={async(formData:FormData)=>{"use server";await signIn("credentials",{email:formData.get("email"),password:formData.get("password"),redirectTo:"/dashboard"});}}><span className="eyebrow">Welcome back</span><h1>Sign in.</h1><label>Email<input name="email" type="email" required autoComplete="email"/></label><label>Password<input name="password" type="password" required autoComplete="current-password"/></label><button className="button">Sign in →</button><p>New to Pulse? <Link href="/register">Create an account</Link></p></form></main>}

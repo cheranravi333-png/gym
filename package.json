@@ -1,0 +1,8 @@
+{
+  "name": "pulse-fitness-platform",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {"dev":"next dev","build":"prisma generate && next build","start":"next start","typecheck":"tsc --noEmit","db:generate":"prisma generate","db:migrate":"prisma migrate dev","db:studio":"prisma studio"},
+  "dependencies": {"@prisma/client":"^6.8.2","bcryptjs":"^3.0.2","framer-motion":"^12.12.1","lucide-react":"^0.511.0","next":"^15.3.2","next-auth":"^5.0.0-beta.28","react":"^19.0.0","react-dom":"^19.0.0","recharts":"^2.15.3","zod":"^3.25.28"},
+  "devDependencies": {"@tailwindcss/postcss":"^4.1.7","prisma":"^6.8.2","tailwindcss":"^4.1.7","typescript":"^5.8.3","@types/bcryptjs":"^2.4.6","@types/node":"^22.15.29","@types/react":"^19.1.6","@types/react-dom":"^19.1.6"}
+}
